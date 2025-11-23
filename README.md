@@ -47,3 +47,14 @@ from the creators of Next.js.
 Check out our
 [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying)
 for more details.
+
+```txt
+- install nextjs tanpa tailwind
+- kalau mau pakai tailwind versi 3 terpaksa pakai cara manual
+- npm install -D tailwindcss@3.4.13 postcss autoprefixer
+- npx tailwindcss init -p
+- npx shadcn@latest init
+- npm i next-themes
+- npx shadcn@latest add dropdown-menu
+
+```
