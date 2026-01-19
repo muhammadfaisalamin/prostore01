@@ -58,3 +58,22 @@ for more details.
 - npx shadcn@latest add dropdown-menu
 
 ```
+
+## GIT
+
+- Sebelumnya buat dulu repository di github
+- git init
+- git add .
+- git commit -m "first commit"
+- git branch -M main
+- git remote add origin https://github.com/muhammadfaisalamin/prostore01.git
+- git push -u origin main
+
+```txt
+
+- npm i -D prisma @prisma/client
+- npx prisma init
+```
+
+- coding product-images sudah. hanya video 26 belum selesai ditonton
+- next video 25
